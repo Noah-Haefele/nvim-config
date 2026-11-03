@@ -1,4 +1,4 @@
-vim.cmd.colorscheme("base16-saga")
+vim.cmd.colorscheme("base16-tomorrow-night")
 
 -- Comment colors
 vim.api.nvim_set_hl(0, "Comment", {
