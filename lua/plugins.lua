@@ -16,4 +16,8 @@ return require('packer').startup(function(use)
 	  'RRethy/base16-nvim'
   }
 
+  use {
+      'lervag/vimtex',
+      branch = 'master'
+  }
 end)
