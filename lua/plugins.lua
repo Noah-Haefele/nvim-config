@@ -4,20 +4,31 @@
 vim.cmd [[packadd packer.nvim]]
 
 return require('packer').startup(function(use)
-  -- Packer can manage itself
-  use 'wbthomason/packer.nvim'
+    -- Packer can manage itself
+    use 'wbthomason/packer.nvim'
 
-  use {
-	  'nvim-telescope/telescope.nvim',
-	  requires = { {'nvim-lua/plenary.nvim'} }
-  }
+    use {
+	    'nvim-telescope/telescope.nvim',
+	    requires = { {'nvim-lua/plenary.nvim'} }
+    }
 
-  use {
-	  'RRethy/base16-nvim'
-  }
+    use {
+	    'RRethy/base16-nvim'
+    }
 
-  use {
-      'lervag/vimtex',
-      branch = 'master'
-  }
+    use {
+        'lervag/vimtex',
+        branch = 'master'
+    }
+
+    use {
+        "windwp/nvim-autopairs",
+        config = function()
+            require("nvim-autopairs").setup({})
+        end
+    }
+
+    use {
+        "lewis6991/gitsigns.nvim"
+    }
 end)
