@@ -1,4 +1,4 @@
-vim.cmd.colorscheme("base16-tomorrow-night")
+vim.cmd.colorscheme("unokai")
 
 -- Comment colors
 vim.api.nvim_set_hl(0, "Comment", {
@@ -12,6 +12,7 @@ vim.api.nvim_set_hl(0, "@comment", {
 })
 
 -- Telescope colors
+--[[
 local colors = require("base16-colorscheme").colors
 
 vim.api.nvim_set_hl(0, "TelescopeNormal", {
@@ -52,6 +53,7 @@ vim.api.nvim_set_hl(0, "TelescopeMatching", {
     fg = colors.base0B,
     bold = true,
 })
+]]
 
 -- Hightlight colors
 vim.api.nvim_set_hl(0, "Visual", {
