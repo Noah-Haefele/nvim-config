@@ -13,10 +13,6 @@ return require('packer').startup(function(use)
     }
 
     use {
-	    'RRethy/base16-nvim'
-    }
-
-    use {
         'lervag/vimtex',
         branch = 'master'
     }
@@ -30,5 +26,16 @@ return require('packer').startup(function(use)
 
     use {
         "lewis6991/gitsigns.nvim"
+    }
+
+    use {
+        'nvim-treesitter/nvim-treesitter',
+        branch = 'master',
+        config = function()
+            require('nvim-treesitter.configs').setup({
+              ensure_installed = { 'python', 'lua' },
+              highlight = { enable = true },
+            })
+        end,
     }
 end)
