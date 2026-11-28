@@ -31,11 +31,5 @@ return require('packer').startup(function(use)
     use {
         'nvim-treesitter/nvim-treesitter',
         branch = 'master',
-        config = function()
-            require('nvim-treesitter.configs').setup({
-              ensure_installed = { 'python', 'lua' },
-              highlight = { enable = true },
-            })
-        end,
     }
 end)
