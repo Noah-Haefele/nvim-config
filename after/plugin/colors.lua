@@ -1,4 +1,4 @@
-vim.cmd.colorscheme("unokai")
+vim.cmd.colorscheme("habamax")
 
 -- Comment colors
 vim.api.nvim_set_hl(0, "Comment", {
