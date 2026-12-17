@@ -1,4 +1,5 @@
-vim.cmd.colorscheme("habamax")
+vim.opt.background = "dark"
+vim.cmd.colorscheme("lunaperche")
 
 -- Comment colors
 vim.api.nvim_set_hl(0, "Comment", {
